@@ -1,0 +1,45 @@
+.sidebar{
+    background-color: #ffff;
+    width: 15%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    padding-left: 2%;
+    padding-top: 80px;
+}
+
+h3{
+    padding: 1rem;
+}
+
+.side-link{
+    display: flex;
+    align-items:center;
+
+}
+.side-link p{
+    padding-left: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.side-link img{
+
+    border-radius: 50%;
+    width:35px;
+    margin-bottom:1rem;
+}
+
+.small-sidebar{
+    width: 5%;
+}
+
+.small-sidebar p{
+    display: none;
+}
+
+.small-sidebar h3{
+    display:none;
+}
+ 
