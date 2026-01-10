@@ -1,23 +1,25 @@
 import React from 'react'
 import './Feed.css'
-import thumbnail1 from '../../assets/thumbnail1.jpg'
-import thumbnail2 from '../../assets/thumbnail2.jpg'
-import thumbnail3 from '../../assets/thumbnail3.jpg'    
-import thumbnail4 from '../../assets/thumbnail4.jpg'
-import thumbnail5 from '../../assets/thumbnail5.jpg'
-import thumbnail6 from '../../assets/thumbnail6.jpg'
-import thumbnail7 from '../../assets/thumbnail7.jpg'
-import thumbnail8 from '../../assets/thumbnail8.jpg'
+import thumbnail1 from '../../assets/thumbnail1.png'
+import thumbnail2 from '../../assets/thumbnail2.png'
+import thumbnail3 from '../../assets/thumbnail3.png'    
+import thumbnail4 from '../../assets/thumbnail4.png'
+import thumbnail5 from '../../assets/thumbnail5.png'
+import thumbnail6 from '../../assets/thumbnail6.png'
+import thumbnail7 from '../../assets/thumbnail7.png'
+import thumbnail8 from '../../assets/thumbnail8.png'
+import { Link } from 'react-router-dom'
 
 const Feed = () => {
   return (
     <>
-    <div className='card'>
+    <div className='feed'>
+        <Link to={`video/40/4529`} className="card">
         <img src={thumbnail1} alt="" />
         <h2>Best Channel to learn coding that help you to be a web developer</h2>
         <h3>chai and code</h3>
         <p>15k view & bull; 2 days ago</p>
-    </div>
+    </Link>
       <div className='card'>
         <img src={thumbnail2} alt="" />
         <h2>Best Channel to learn coding that help you to be a web developer</h2>
@@ -56,6 +58,7 @@ const Feed = () => {
         <h2>Best Channel to learn coding that help you to be a web developer</h2>
         <h3>chai and code</h3>
         <p>15k view & bull; 2 days ago</p>
+    </div>
     </div>
     </>
     
