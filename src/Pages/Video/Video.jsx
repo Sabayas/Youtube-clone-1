@@ -29,8 +29,24 @@ const Video = () => {
       <p>Greatstack</p>
       <span>1M Subscriber</span>
       </div>
-      <button>Subscriber</button>
-      
+      <button>Subscribe</button>
+      <div className="vid-description">
+        <p>Channel that makes learning web development easy and fun.</p>
+        <hr />
+        <h4>130 Comments</h4>
+        <div className="comment">
+          <img src={user_profile} alt="" />
+        </div>
+        <h3>Jack Nicholson <span>1 day ago</span></h3>
+        <p>A global company that provides innovative solutions for businesses.</p>
+        <div className="comment-action">
+          <img src={like} alt="" />
+          <span>244</span>
+          <img src={dislike} alt="" />
+          <span>12</span>
+          <button>Reply</button>
+        </div>
+      </div>
     </div>
   )
 }
